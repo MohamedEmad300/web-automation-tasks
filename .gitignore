@@ -1,0 +1,8 @@
+venv/
+.claude/
+docs/
+__pycache__/
+*.pyc
+*.pdf
+*.egg-info/
+.env
